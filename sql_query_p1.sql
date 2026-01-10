@@ -103,7 +103,7 @@ WHERE
  --Data Analysis & Business key problem & Answers
 
  -- My analysis & Findings
- -- Q.1 Write  a SQL query to calculate all column fro  sales made on '2022-11-05'.
+ -- Q.1 Write  a SQL query to calculate all column from sales made on '2022-11-05'.
  -- Q.2 Write a SQL query to retrieve all transaction where the category is 'clothing' and the quantity sold is more than 10 in the month of NOV 2022
  -- Q.3 Write a SQL query to calculate the total sales (toatal_sales) for each category.
  -- Q.4 Write a SQL query to find the average age of customers who purchase items from the 'Beauty' category.
@@ -116,7 +116,7 @@ WHERE
 
 
 
--- Q.1 Write  a SQL query to calculate all column fro  sales made on '2022-11-05'.
+-- Q.1 Write  a SQL query to calculate all column from sales made on '2022-11-05'.
 
  SELECT *
  FROM retail_sales
@@ -223,3 +223,4 @@ GROUP BY
 
 
 -- End of project	
+
